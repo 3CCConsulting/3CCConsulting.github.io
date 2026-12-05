@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CRM Build | Cornett Consulting Company</title>
+<meta name="description" content="A pipeline CRM set up in your own Google account, with no subscription and no vendor holding your data. Try the demo with made-up sample data.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:ital,wght@0,400;0,500;0,600;1,500;1,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=2026-10-30a">
+<script defer src="https://cloud.umami.is/script.js" data-website-id="6a7a640a-e43c-48ce-8b0c-c7c4c5e267f7"></script>
+<style>
+  .page-header p.lede + p.lede{margin-top:14px;}
+  section.tight-top{padding-top:32px;}
+  section.tight-bottom{padding-bottom:28px;}
+</style>
+</head>
+<body id="top">
+
+<header>
+  <nav class="wrap">
+    <div class="brand">
+      <a class="logo-link" href="index.html" aria-label="Cornett Consulting Company, home">
+        <img src="logo-mark.png" alt="Cornett Consulting Company">
+      </a>
+      <span class="logo-tag"><span>Strategy</span><span>Innovation</span><span>Transformation</span></span>
+    </div>
+    <div class="navlinks">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="aerospace-defense.html">Aerospace &amp; Defense</a>
+      <a href="about.html">About</a>
+      <a href="resources.html#guides">Guides</a>
+      <a href="resources.html">Resources</a>
+    </div>
+    <a class="btn" href="#contact">Get in touch</a>
+  </nav>
+</header>
+
+<section class="page-header">
+  <div class="wrap reveal">
+    <a class="backlink" href="index.html">Home</a>
+    <span class="eyebrow">CRM Build</span>
+    <h1>A CRM built around how you actually follow up</h1>
+    <p class="lede">I built my own pipeline tool because I didn't want to pay for another subscription or seat. It lives in my own Google account, so I decide who has access and no software vendor sits in the middle holding a copy. Now I build the same thing for other small businesses.</p>
+    <p class="lede">If your leads live in your head, a notes app and a pile of texts, that works fine right up until one goes cold because nobody called Tuesday.</p>
+  </div>
+</section>
+
+<section class="tight-top">
+  <div class="wrap">
+    <div class="reveal">
+      <h2>What you get</h2>
+    </div>
+    <div class="for-list reveal">
+      <div class="for-item">A drag-and-drop pipeline: Lead, Discovery Call, Proposal Sent, Won or Lost</div>
+      <div class="for-item">A page for every contact, with notes and a next step</div>
+      <div class="for-item">Follow-ups that land on your Google Calendar</div>
+      <div class="for-item">A forecast that weighs each deal by its odds, so you see what's likely and not what you're hoping for</div>
+      <div class="for-item">Lead source and industry on every contact, so you know where your work really comes from</div>
+      <div class="for-item">Everything syncs between your phone and your computer, because it all lives in your Google account</div>
+      <div class="for-item">Works on your phone, and you can export to CSV whenever you want</div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="reveal">
+      <h2>Your data stays yours</h2>
+      <p>It lives in your own Google account and you decide who has access. When a CRM company keeps your contacts in its own database, a breach on their end is a breach of yours. I don't run one. There's no CCC database to break into, because the app talks straight to your Google account and I never see what's in it.</p>
+      <p>I never hold your data, so there's nothing to hand back or pull out of my systems.</p>
+    </div>
+  </div>
+</section>
+
+<section class="tight-bottom">
+  <div class="wrap">
+    <div class="reveal">
+      <h2>Look before you talk to me</h2>
+      <p>Open the demo. It runs on made-up sample data in its own window, and it doesn't touch anything real.</p>
+      <p style="margin-top:20px;"><a class="btn" href="https://3ccconsulting.com/crm/?demo&amp;config=example" target="_blank" rel="noopener" data-umami-event="CRM demo click">Try the demo!</a></p>
+      <p style="margin-top:20px;">Change anything you want. It resets when you open a new window.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="tight-top">
+  <div class="wrap contact-grid">
+    <div class="reveal">
+      <h2>Fifteen minutes, no prep</h2>
+      <p>Tell me how you track leads now and I'll tell you if this fits.</p>
+    </div>
+    <div class="contact-card reveal">
+      <div class="contact-row"><span>Phone</span><a href="tel:+15139237656" data-umami-event="Phone click">513.923.7656</a></div>
+      <div class="contact-row"><span>Email</span><a href="mailto:hello@3ccconsulting.com" data-umami-event="Email click">hello@3ccconsulting.com</a></div>
+      <a class="btn" href="https://cal.com/sarah-cornett-foddyd" data-umami-event="Book a call">Book a 15-minute call</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <img src="logo.png" alt="Cornett Consulting Company">
+    <span class="meta">© 2026 Cornett Consulting Company · Middletown, Ohio</span>
+  </div>
+</footer>
+
+<script>
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, {threshold:0.15});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
