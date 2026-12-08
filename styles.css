@@ -641,6 +641,8 @@
     .drop-menu-in{border:0; box-shadow:none; background:transparent; padding:0; text-align:center;}
     .navdrop:focus-within .drop-menu{display:none;}
     .navdrop.open .drop-menu{display:block;}
+    .navdrop.open{flex-basis:100%; justify-content:center; row-gap:2px;}
+    .navdrop.open .drop-menu{padding-top:4px;}
     .drop-menu a{padding:6px 2px; font-size:15px;}
   }
   .service.wide{grid-column:1 / -1;}
